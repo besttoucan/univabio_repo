@@ -42,6 +42,12 @@ export function Sponsors({ index = "02" }: { index?: string }) {
                     ) : (
                       <span className={styles.wordmark}>{sponsor.name}</span>
                     )}
+                    {sponsor.yc ? (
+                      <span className={styles.yc}>
+                        Backed by
+                        <img src="/sponsors/y-combinator.svg" alt="Y Combinator" loading="lazy" decoding="async" />
+                      </span>
+                    ) : null}
                   </a>
                 </li>
               );

@@ -60,6 +60,8 @@ export interface Sponsor {
    * case the ticker falls back to setting the name as a wordmark.
    */
   logo?: string;
+  /** Backed by Y Combinator: the ticker shows a YC tag under the logo. */
+  yc?: boolean;
 }
 
 export interface Person {

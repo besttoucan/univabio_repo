@@ -34,7 +34,10 @@
 
 .link {
   display: flex;
+  flex-direction: column;
+  justify-content: center;
   align-items: center;
+  gap: 10px;
   min-height: 44px;
   text-decoration: none;
 }
@@ -58,6 +61,28 @@
 .link:focus-visible .logo {
   opacity: 1;
   filter: none;
+}
+
+/* "Backed by Y Combinator" tag, a sticker pill under the logo; keeps YC's own colours */
+.yc {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 9px;
+  border: 1.5px solid var(--ink);
+  border-radius: 999px;
+  background: var(--paper-2);
+  box-shadow: var(--pop-sm);
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  white-space: nowrap;
+  color: var(--ink);
+}
+
+.yc img {
+  display: block;
+  height: 15px;
+  width: auto;
 }
 
 .wordmark {
