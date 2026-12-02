@@ -248,10 +248,10 @@ export const judgingCriteria: JudgingCriterion[] = [
 // self-hosted under public/sponsors and normalized by tools/prepare-logos.py.
 export const sponsors: Sponsor[] = [
   { name: "Momen", href: "https://momen.app/", logo: "/sponsors/momen.png" },
-  { name: "CodeCrafters", href: "https://codecrafters.io/", logo: "/sponsors/codecrafters.png" },
+  { name: "CodeCrafters", href: "https://codecrafters.io/", logo: "/sponsors/codecrafters.png", yc: true },
   { name: "Tin Computer", href: "https://tin.computer/", logo: "/sponsors/tin-computer.png" },
   { name: "Adaption Labs", href: "https://adaptionlabs.ai/", logo: "/sponsors/adaption-labs.png" },
-  { name: "Protoflow", href: "https://www.protoflow.ai/", logo: "/sponsors/protoflow.png" },
+  { name: "Protoflow", href: "https://www.protoflow.ai/", logo: "/sponsors/protoflow.png", yc: true },
   { name: "InterviewBuddy", href: "https://interviewbuddy.net/", logo: "/sponsors/interviewbuddy.png" },
   { name: "DevSwarm", href: "https://devswarm.ai", logo: "/sponsors/devswarm.png" },
   { name: "MeDo", href: "https://medo.dev/home", logo: "/sponsors/medo.png" },
