@@ -92,8 +92,9 @@ export function RulesPage() {
                 <p>
                   Every prize is non-cash: sponsor product credits, subscriptions, software
                   licenses, domains, and similar benefits. None of it can be exchanged or redeemed
-                  for cash. 104 entrants receive something, because the Tin Computer growth credit
-                  alone is awarded to 100 of them.
+                  for cash. Every participant receives a $500 RISE Research scholarship credit. On
+                  top of that, 104 entrants win a category prize, because the Tin Computer growth
+                  credit alone is awarded to 100 of them.
                 </p>
 
                 <h3>Dates</h3>

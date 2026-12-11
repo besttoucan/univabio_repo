@@ -11,6 +11,12 @@
   --tone: var(--bronze);
   --halo: #fbe3d3;
 }
+.everyone {
+  --tone: var(--glow-4);
+  --halo: var(--tint-mint);
+  /* the one award everybody gets: a full-width banner above the other specials */
+  grid-column: 1 / -1;
+}
 .build {
   --tone: var(--glow-1);
   --halo: var(--tint-lilac);

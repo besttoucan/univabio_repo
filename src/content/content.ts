@@ -201,6 +201,13 @@ export const prizes: Prize[] = [
     ],
   },
   {
+    rank: "RISE Research scholarship credit",
+    winners: "Every participant",
+    value: 500,
+    award: "everyone",
+    items: ["A $500 RISE Research scholarship credit for each participant"],
+  },
+  {
     rank: "Best no-code AI app",
     winners: "1 winner, built with Momen",
     value: 2000,
@@ -256,6 +263,8 @@ export const sponsors: Sponsor[] = [
   { name: "DevSwarm", href: "https://devswarm.ai", logo: "/sponsors/devswarm.png" },
   { name: "MeDo", href: "https://medo.dev/home", logo: "/sponsors/medo.png" },
   { name: ".xyz", href: "https://gen.xyz/", logo: "/sponsors/xyz.png" },
+  // TODO: Ryan review. Add RISE Research's site and logo; until then the ticker sets the name as a wordmark.
+  { name: "RISE Research" },
 ];
 
 // TODO: Ryan review. The winning projects are not in this repo yet and Devpost
@@ -374,12 +383,12 @@ export const faqGroups: FaqGroup[] = [
       {
         question: "Are the prizes cash?",
         answer:
-          "No. Every prize is non-cash: sponsor credits, subscriptions, licenses, and domains. They cannot be redeemed for money.",
+          "No. Every prize is non-cash: sponsor credits, scholarship credits, subscriptions, licenses, and domains. They cannot be redeemed for money.",
       },
       {
         question: "How many entrants win something?",
         answer:
-          "104, across the five categories. The Tin Computer growth credit alone goes to 100 entrants.",
+          "Everyone. Every participant gets a $500 RISE Research scholarship credit. On top of that, 104 entrants win across the five prize categories, 100 of them through the Tin Computer growth credit.",
       },
       {
         question: "Who is judging?",

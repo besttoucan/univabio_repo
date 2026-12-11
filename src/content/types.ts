@@ -33,7 +33,7 @@ export interface ScheduleEvent {
   end?: string;
 }
 
-export type PrizeAward = "first" | "second" | "third" | "build" | "many";
+export type PrizeAward = "first" | "second" | "third" | "everyone" | "build" | "many";
 
 export interface Prize {
   rank: string;
@@ -41,7 +41,7 @@ export interface Prize {
   /** Total sponsor-credit value of the tier, already summed. */
   value: number;
   items: string[];
-  /** Picks the award's colour and its mark: the three placings, then the two specials. */
+  /** Picks the award's colour and its mark: the three placings, then the specials. */
   award: PrizeAward;
 }
 

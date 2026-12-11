@@ -5,7 +5,8 @@ const PLACE: Partial<Record<PrizeAward, string>> = { first: "1", second: "2", th
 /**
  * One glyph per award, drawn in currentColor. The placings are medals whose
  * disc is a cell membrane; the specials say what they reward: a no-code flow
- * of linked blocks, and a hundred cells for a hundred winners.
+ * of linked blocks, a graduation cap for the scholarship credit everyone
+ * gets, and a hundred cells for a hundred winners.
  */
 export function PrizeMark({ award, className }: { award: PrizeAward; className?: string }) {
   const place = PLACE[award];
@@ -41,6 +42,13 @@ export function PrizeMark({ award, className }: { award: PrizeAward; className?:
             {place}
           </text>
         </>
+      ) : award === "everyone" ? (
+        <g strokeWidth={2.4}>
+          <path d="M40 14 74 30 40 46 6 30Z" fill="currentColor" fillOpacity={0.14} />
+          <path d="M20 37v14c0 6 9 11 20 11s20-5 20-11V37" />
+          <path d="M74 30v18" />
+          <circle cx="74" cy="51" r="3.5" fill="currentColor" stroke="none" />
+        </g>
       ) : award === "build" ? (
         <g strokeWidth={2.2}>
           <rect x="8" y="12" width="22" height="16" rx="3" />

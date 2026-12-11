@@ -35,7 +35,7 @@ export function Prizes({ index = "01" }: { index?: string }) {
           index={index}
           id="prizes-title"
           title="Prizes."
-          lede="First place takes the largest single share. The Tin Computer credit is the widest, reaching 100 entrants."
+          lede="First place takes the largest single share. Every participant gets a $500 RISE Research scholarship credit."
         />
 
         <ol className={styles.podium}>
@@ -52,7 +52,7 @@ export function Prizes({ index = "01" }: { index?: string }) {
         </ul>
 
         <p className={`fine ${styles.note}`}>
-          Values as published by each sponsor on the{" "}
+          Values as given by each sponsor. Official prize rules on the{" "}
           <a href={DEVPOST_URL} target="_blank" rel="noopener noreferrer">
             Devpost listing
           </a>
