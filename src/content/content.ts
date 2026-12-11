@@ -67,7 +67,7 @@ export const pageLinks: NavLink[] = [
   { label: "Rules & FAQ", href: "/rules/" },
 ];
 
-export const metaStrip = ["Online", "Worldwide", "Students 13+", "$40,000 in prizes"];
+export const metaStrip = ["Online", "Worldwide", "Students 13+", "$100,000 in prizes raised"];
 
 // Projects from the organizers; countries from the Devpost country breakdown
 // export of Nov 23, 2026: 84 rows, less "unknown" and a duplicate Thailand.
@@ -75,7 +75,7 @@ export const stats: Stat[] = [
   { value: 935, label: "Participants" },
   { value: 243, label: "Projects built" },
   { value: 82, label: "Countries" },
-  { value: 40000, prefix: "$", label: "In sponsor prizes" },
+  { value: 100000, prefix: "$", label: "In prizes raised" },
   { value: 41, label: "Judges on the panel" },
 ];
 

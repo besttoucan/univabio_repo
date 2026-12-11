@@ -9,7 +9,7 @@ export function PrizesPage() {
       <PageHeader
         kicker="Five categories, 104 winners"
         title="Prizes"
-        lede="Roughly $40,000 in sponsor prizes. None of it is cash: every prize is credit, a subscription, a license, or a domain."
+        lede="$100,000 in prizes raised. None of it is cash: every prize is credit, a subscription, a license, or a domain."
       />
       <Prizes index="01" />
       <Sponsors index="02" />

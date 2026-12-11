@@ -40,7 +40,7 @@ const pages: Record<string, PageMeta> = {
     imageAlt: "UnivaBio: artificial intelligence for human health. Online worldwide, students 13 and up, closes October 6, 2026.",
     title: "UnivaBio · Online AI healthcare hackathon for students",
     description:
-      "An online AI healthcare hackathon for students 13+, worldwide. Build an AI project for human health by October 6, 2026. $40,000 in non-cash sponsor prizes.",
+      "An online AI healthcare hackathon for students 13+, worldwide. Build an AI project for human health by October 6, 2026. $100,000 in non-cash prizes raised.",
   },
   "compete/index.html": {
     path: "/compete/",
@@ -53,10 +53,10 @@ const pages: Record<string, PageMeta> = {
   "prizes/index.html": {
     path: "/prizes/",
     image: "/og/prizes.png",
-    imageAlt: "UnivaBio prizes: $40,000 on the table, 104 winners, five categories, none of it cash.",
+    imageAlt: "UnivaBio prizes: $100,000 raised, 104 winners, five categories, none of it cash.",
     title: "Prizes · UnivaBio AI healthcare hackathon",
     description:
-      "$40,000 in non-cash sponsor prizes across five categories, awarded to 104 entrants of this online student hackathon, and the companies putting them up.",
+      "$100,000 in non-cash prizes raised across five categories, awarded to 104 entrants of this online student hackathon, and the companies putting them up.",
   },
   "rules/index.html": {
     path: "/rules/",

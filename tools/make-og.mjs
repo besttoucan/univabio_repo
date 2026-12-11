@@ -34,7 +34,7 @@ const cards = [
   },
   {
     name: "prizes",
-    title: "<em>$40,000</em> on the table.",
+    title: "<em>$100,000</em> raised.",
     facts: "104 winners &nbsp;/&nbsp; Five categories &nbsp;/&nbsp; None of it cash",
   },
   {
